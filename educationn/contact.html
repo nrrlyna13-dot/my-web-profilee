@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Student Profile</title>
+    <link rel = "stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 1.HEADER & 3-PAGE NAVIGATION -->
+    <header>
+        <h1>My Official Website</h1>
+        <nav>
+            <a href = "index.html">Home</a>
+            <a href = "education.html">Education</a>
+            <a href = "contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <!-- 2. CONTACT FORM SECTION -->
+        <section>
+            <h2>Contact Me</h2>
+            <p>Please fill in the form below to send a message or inquiry.</p>
+            
+            <form action="#" method="post">
+                <label for="Nur Liyana Binti Abdul Halim">Full Name:</label>
+                <input type="text" id="Nur Liyana Binti Abdul Halim" name="Nur Liyana Binti Abdul Halim" placeholder= "Nur Liyana Binti Abdul Halim" required>
+
+                <label for="nrrlyna13@gmail.com">Email address:</label>
+                <input type="email" id="nrrlyna13@gmail.com" name="nrrlyna13@gmail.com" placeholder="nrrlyna13@gmail.com" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="016-452-0887" required>
+
+                <label for="purpose">Purpose:</label>
+                <select id="purpose" name="purpose" required>
+                    <option value="general">General Inquiry</option>
+                    <option value="project">Project Collaboration</option>
+                    <option value="internship">Internship/Job Opportunity</option>
+                </select>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" placeholder="Enter your message here..." required></textarea>
+
+                <button type="submit" class="btn-submit">Send Message</button>
+                <button type="reset" class=" btn-reset">Clear Form </button>
+            </form>
+        </section>
+
+        <!-- 3. DIRECT CONTACT INFORMATION -->
+         <section>
+            <h2>Direct Contact Information</h2>
+            <p>You can also reach me directly through:</p>
+            <ul>
+                <li><strong>Location:</strong>Arau, Perlis, Malaysia.</li>
+                <li><strong>Student Email:</strong>18dit26f1045@student.ptss.edu.my</li>
+                <li><strong>GitHub Profile:</strong><a>GitHub Profile</a></li>
+            </ul>
+         </section>
+
+    <!-- 3. FOOTER -->
+    <footer>
+        <p>&copy; 2026 Student Profile. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
