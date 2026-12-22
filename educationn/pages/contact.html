@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <title>Contact - Student Profile</title>
-    <link rel = "stylesheet" href="style.css">
+    <link rel = "stylesheet" href="../css/style.css">
 </head>
 <body>
     <!-- 1.HEADER & 3-PAGE NAVIGATION -->
     <header>
         <h1>My Official Website</h1>
         <nav>
-            <a href = "index.html">Home</a>
+            <a href = "../index.html">Home</a>
             <a href = "education.html">Education</a>
             <a href = "contact.html" class="active">Contact</a>
         </nav>
@@ -21,12 +21,12 @@
             <h2>Contact Me</h2>
             <p>Please fill in the form below to send a message or inquiry.</p>
             
-            <form action="#" method="post">
-                <label for="Nur Liyana Binti Abdul Halim">Full Name:</label>
-                <input type="text" id="Nur Liyana Binti Abdul Halim" name="Nur Liyana Binti Abdul Halim" placeholder= "Nur Liyana Binti Abdul Halim" required>
+            <form id="contactForm" action="#" method="post" novalidate>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
 
-                <label for="nrrlyna13@gmail.com">Email address:</label>
-                <input type="email" id="nrrlyna13@gmail.com" name="nrrlyna13@gmail.com" placeholder="nrrlyna13@gmail.com" required>
+                <label for="email">Email address:</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
 
                 <label for="phone">Phone Number:</label>
                 <input type="tel" id="phone" name="phone" placeholder="016-452-0887" required>
@@ -40,10 +40,14 @@
 
                 <label for="message">Message:</label>
                 <textarea id="message" name="message" rows="5" placeholder="Enter your message here..." required></textarea>
+                <p id="charCount">0/300 characters</p>
 
                 <button type="submit" class="btn-submit">Send Message</button>
-                <button type="reset" class=" btn-reset">Clear Form </button>
+                <button type="reset" class="btn-reset">Clear Form </button>
             </form>
+
+            <!-- Confirming or error message will appear here -->
+            <div id="formMessage" role="status"></div>
         </section>
 
         <!-- 3. DIRECT CONTACT INFORMATION -->
@@ -53,7 +57,7 @@
             <ul>
                 <li><strong>Location:</strong>Arau, Perlis, Malaysia.</li>
                 <li><strong>Student Email:</strong><a href="mailto:18dit26f1045@student.ptss.edu.my">18dit26f1045@student.ptss.edu.my</a></li>
-                <li><strong>GitHub:</strong> <a href="https://github.com/nrrlyna13-dot" target="_blank">https://nrrlyna13-dot.github.io/my-web-profile/</a></li>
+                <li><strong>GitHub:</strong> <a href="https://github.com/nrrlyna13-dot/my-web-profilee " target="_blank">https://github.com/nrrlyna13-dot/my-web-profilee</a></li>
             </ul>
          </section>
 
@@ -62,5 +66,7 @@
         <p>&copy; 2026 Student Profile. All rights reserved.</p>
     </footer>
 
+    <!-- Link to external JavaScript -->
+    <script src="../js/script.js"></script>
 </body>
 </html>
